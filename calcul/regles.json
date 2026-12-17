@@ -1,0 +1,100 @@
+{
+  "version": 20261217,
+  "years": [
+    {
+      "year": 2026,
+      "ae": {
+        "capServices": 200000,
+        "capCommerce": 500000,
+        "rateServicesBp": 100,
+        "rateCommerceBp": 50,
+        "clientThreshold": 80000,
+        "clientRateBp": 3000,
+        "abatementBp": 0,
+        "abatementMethods": [],
+        "abatementToConfirm": [],
+        "cnss": [
+          { "taxUpTo": 125, "due": 300 },
+          { "taxUpTo": 250, "due": 390 },
+          { "taxUpTo": 625, "due": 570 },
+          { "taxUpTo": 1250, "due": 720 },
+          { "taxUpTo": 2500, "due": 1050 },
+          { "taxUpTo": 6250, "due": 1500 },
+          { "taxUpTo": 12500, "due": 2250 },
+          { "taxUpTo": null, "due": 3600 }
+        ],
+        "yearsOverToExit": 2
+      },
+      "sarl": {
+        "isRateBp": 2000,
+        "minimumBp": 25,
+        "minimumFloor": 3000,
+        "minimumExemptMonths": 36,
+        "dividendBp": 1125,
+        "vatBp": 2000,
+        "vatMonthlyFrom": 1000000
+      },
+      "sources": {
+        "rate": { "article": "CGI 2026, art. 73-III", "url": "https://www.finances.gov.ma/Publication/dgi/2025/CGI-2026-FR.pdf" },
+        "cap": { "article": "CGI 2026, art. 42 ter-II", "url": "https://www.finances.gov.ma/Publication/dgi/2025/CGI-2026-FR.pdf" },
+        "exit": { "article": "CGI 2026, art. 43-4°", "url": "https://www.finances.gov.ma/Publication/dgi/2025/CGI-2026-FR.pdf" },
+        "client": { "article": "CGI 2026, art. 42 bis, 73-II-G-8°", "url": "https://www.finances.gov.ma/Publication/dgi/2025/CGI-2026-FR.pdf" },
+        "cnss": { "article": "CGI 2026, art. 73-II-B-6°, 73-III", "url": "https://www.finances.gov.ma/Publication/dgi/2025/CGI-2026-FR.pdf" },
+        "deadline": { "article": "CGI 2026, art. 82 bis-II", "url": "https://www.finances.gov.ma/Publication/dgi/2025/CGI-2026-FR.pdf" },
+        "rounding": { "article": "CGI 2026, art. 167", "url": "https://www.finances.gov.ma/Publication/dgi/2025/CGI-2026-FR.pdf" },
+        "vatExempt": { "article": "CGI 2026, art. 91-II-3°", "url": "https://www.finances.gov.ma/Publication/dgi/2025/CGI-2026-FR.pdf" },
+        "is": { "article": "CGI 2026, art. 19-I-A", "url": "https://www.finances.gov.ma/Publication/dgi/2025/CGI-2026-FR.pdf" },
+        "minimum": { "article": "CGI 2026, art. 144-I", "url": "https://www.finances.gov.ma/Publication/dgi/2025/CGI-2026-FR.pdf" },
+        "dividend": { "article": "CGI 2026, art. 247-XXXVII-C", "url": "https://www.finances.gov.ma/Publication/dgi/2025/CGI-2026-FR.pdf" }
+      }
+    },
+    {
+      "year": 2027,
+      "ae": {
+        "capServices": 200000,
+        "capCommerce": 500000,
+        "rateServicesBp": 100,
+        "rateCommerceBp": 50,
+        "clientThreshold": 100000,
+        "clientRateBp": 2000,
+        "abatementBp": 5000,
+        "abatementMethods": ["card"],
+        "abatementToConfirm": ["transfer"],
+        "cnss": [
+          { "taxUpTo": 125, "due": 300 },
+          { "taxUpTo": 250, "due": 390 },
+          { "taxUpTo": 625, "due": 570 },
+          { "taxUpTo": 1250, "due": 720 },
+          { "taxUpTo": 2500, "due": 1050 },
+          { "taxUpTo": 6250, "due": 1500 },
+          { "taxUpTo": 12500, "due": 2250 },
+          { "taxUpTo": null, "due": 3600 }
+        ],
+        "yearsOverToExit": 2
+      },
+      "sarl": {
+        "isRateBp": 2000,
+        "minimumBp": 25,
+        "minimumFloor": 3000,
+        "minimumExemptMonths": 36,
+        "dividendBp": 1000,
+        "vatBp": 2000,
+        "vatMonthlyFrom": 1000000
+      },
+      "sources": {
+        "rate": { "article": "CGI, art. 73-III", "url": "https://www.finances.gov.ma/Publication/dgi/2025/CGI-2026-FR.pdf" },
+        "cap": { "article": "CGI, art. 42 ter-II", "url": "https://www.finances.gov.ma/Publication/dgi/2025/CGI-2026-FR.pdf" },
+        "exit": { "article": "CGI, art. 43-4°", "url": "https://www.finances.gov.ma/Publication/dgi/2025/CGI-2026-FR.pdf" },
+        "client": { "article": "Loi de finances 2027, CGI art. 42 bis, 73-II-F-17°", "url": "https://www.sgg.gov.ma/BO/AR/3111/2026/BO_7568-bis_Ar.pdf" },
+        "abatement": { "article": "Loi de finances 2027, CGI art. 247-XXXXIX", "url": "https://www.sgg.gov.ma/BO/AR/3111/2026/BO_7568-bis_Ar.pdf" },
+        "cnss": { "article": "CGI, art. 73-II-B-6°, 73-III", "url": "https://www.finances.gov.ma/Publication/dgi/2025/CGI-2026-FR.pdf" },
+        "deadline": { "article": "CGI, art. 82 bis-II", "url": "https://www.finances.gov.ma/Publication/dgi/2025/CGI-2026-FR.pdf" },
+        "rounding": { "article": "CGI, art. 167", "url": "https://www.finances.gov.ma/Publication/dgi/2025/CGI-2026-FR.pdf" },
+        "vatExempt": { "article": "CGI, art. 91-II-3°", "url": "https://www.finances.gov.ma/Publication/dgi/2025/CGI-2026-FR.pdf" },
+        "is": { "article": "CGI, art. 19-I-A", "url": "https://www.finances.gov.ma/Publication/dgi/2025/CGI-2026-FR.pdf" },
+        "minimum": { "article": "CGI, art. 144-I", "url": "https://www.finances.gov.ma/Publication/dgi/2025/CGI-2026-FR.pdf" },
+        "dividend": { "article": "CGI, art. 247-XXXVII-C", "url": "https://www.finances.gov.ma/Publication/dgi/2025/CGI-2026-FR.pdf" }
+      }
+    }
+  ]
+}
